@@ -1,0 +1,27 @@
+{
+  "dataset_name": "Synthetic Demonstration Dataset (demo_job_scams.csv)",
+  "is_demo_dataset": true,
+  "total_samples": 60,
+  "train_samples": 45,
+  "test_samples": 15,
+  "fraudulent_samples": 30,
+  "legitimate_samples": 30,
+  "trained_at_utc": "2026-12-05T23:41:23.107040+00:00",
+  "metrics": {
+    "random_forest": {
+      "accuracy": 0.8667,
+      "precision": 1.0,
+      "recall": 0.7143,
+      "f1_score": 0.8333,
+      "roc_auc": 1.0
+    },
+    "xgboost": {
+      "accuracy": 0.8667,
+      "precision": 1.0,
+      "recall": 0.7143,
+      "f1_score": 0.8333,
+      "roc_auc": 0.9286
+    }
+  },
+  "disclaimer": "Synthetic demonstration dataset only; metrics reflect held-out synthetic samples, not real-world accuracy."
+}
